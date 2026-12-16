@@ -9,5 +9,38 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-162240-84EF-UniversalPointSetsForPlanarGraphsThroughEleven",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a6fe7d42320efc31ffea31fd63f650e35021272a4914e790394c87631915cba5",
+      "source": {
+        "revision": "289f58f69bac557d464bc95f58ba1c4692ce0f6f",
+        "path": "README.md",
+        "sha256": "a7d3b1b9ee429069ec0f8f49cbcb06d9f50b8ea6e74bacea8981bbf56bffa587",
+        "authors": [
+          "Jean Cardinal",
+          "Michael Hoffmann",
+          "Vincent Kusters",
+          "Manfred Scheucher",
+          "Hendrik Schrezenmaier",
+          "Raphael Steiner"
+        ],
+        "locator": "Problem 45, Partial results, universal sets through order eleven",
+        "prior_credit": "Cardinal, Hoffmann and Kusters give matching sets through order ten. Scheucher, Schrezenmaier and Steiner rule out eleven points at order eleven and exhibit twelve integer points."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $1\\le n\\le10$ there is a universal set of size $n$ for order $n$. For order $11$ there is a universal set of size $12$, and every universal set for that order has at least $12$ points.",
+          "title": "Universal point sets for planar graphs through order eleven",
+          "value": "This gives the first order where spare points are necessary."
+        },
+        "zh": {
+          "statement": "对 $1\\le n\\le10$，有大小为 $n$ 的点集对 $n$ 阶通用。对 $11$ 阶，有大小为 $12$ 的通用点集，且每个通用点集都至少有 $12$ 个点。",
+          "title": "一至十一阶平面图的通用点集",
+          "value": "这是首次需要备用点的规模。"
+        }
+      }
+    }
+  }
 }
