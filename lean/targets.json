@@ -12,23 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a6fe7d42320efc31ffea31fd63f650e35021272a4914e790394c87631915cba5",
-      "source": {
-        "revision": "289f58f69bac557d464bc95f58ba1c4692ce0f6f",
-        "path": "README.md",
-        "sha256": "a7d3b1b9ee429069ec0f8f49cbcb06d9f50b8ea6e74bacea8981bbf56bffa587",
-        "authors": [
-          "Jean Cardinal",
-          "Michael Hoffmann",
-          "Vincent Kusters",
-          "Manfred Scheucher",
-          "Hendrik Schrezenmaier",
-          "Raphael Steiner"
-        ],
-        "locator": "Problem 45, Partial results, universal sets through order eleven",
-        "prior_credit": "Cardinal, Hoffmann and Kusters give matching sets through order ten. Scheucher, Schrezenmaier and Steiner rule out eleven points at order eleven and exhibit twelve integer points."
-      },
       "reading": {
         "en": {
           "statement": "For $1\\le n\\le10$ there is a universal set of size $n$ for order $n$. For order $11$ there is a universal set of size $12$, and every universal set for that order has at least $12$ points.",
@@ -40,7 +23,48 @@
           "title": "一至十一阶平面图的通用点集",
           "value": "这是首次需要备用点的规模。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At order one a single point suffices. Both ten and eleven are included. An injective assignment already excludes sets of fewer than eleven points. The obstruction rules out eleven. Exactly one site may go unused on the twelve-point witness.",
+        "correspondence": {
+          "conclusion": "For $1\\le n\\le10$ there is a universal set of size $n$ for order $n$. For order $11$ there is a universal set of size $12$, and every universal set for that order has at least $12$ points.",
+          "correspondence": "The first conjunct has both endpoints included and permits a different set for each order. The last two conjuncts state attainment at twelve and the lower bound for order eleven. Together these are the two inputs for the Kobourov deduction.",
+          "definitions": "Use labels in Fin n. Adjacent pairs are unordered. Closed segments for distinct edges may meet only at images of common labels. The additional vertex test also covers isolated vertices. By Fáry’s theorem planarity of simple graphs is equivalent to admitting such a drawing with unrestricted coordinates. ",
+          "hypotheses": "A universal set for order $n$ is a finite set in the real plane on which every simple planar graph on $n$ vertices admits an injective straight-line drawing. Edges meet only at common endpoints. No other vertex lies on an edge. The subset and labeling may depend on the graph.",
+          "reviewer": "site-review-ryyiLgLvSSeUXzGJDKKdJVxny6qHXKXi6wi2J3cf58w",
+          "scope": "Theorem 3 of Cardinal, Hoffmann and Kusters supplies a separate witness for each order from one to ten. Corollary 3 of Scheucher, Schrezenmaier and Steiner gives the exact value at eleven. The lower bound uses the paper’s computer-assisted obstruction. The explicit upper witness was checked separately by enumerating noncrossing triangulations on eleven-point subsets of the listed coordinates. The check concerns the upper bound only.",
+          "source_statement": "For $1\\le n\\le10$ there is a universal set of size $n$ for order $n$. For order $11$ there is a universal set of size $12$, and every universal set for that order has at least $12$ points."
+        },
+        "dependencies": "Finite graphs, finite sets, cardinalities and closed segments in the real plane. ",
+        "domains": "Natural orders, finite simple graphs with labeled vertices and finite sets in the real Euclidean plane. ",
+        "evidence": {
+          "audit_sha256": "5227800ea603465a5bbcae1207b5fb7744de011b967fc5d75185f8758e9da278",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3320dcfcb3f5648bb258a08ae5abbc11669832e6c0bd0e60b757992e7989146f"
+        },
+        "nonvacuity": "An edgeless graph is planar at every order. A triangle needs three noncollinear points. For a fixed order, take one drawing per labeled planar graph. The finite union of their vertex sets is universal.",
+        "preparer": "site-publication-289f58f69bac557d464bc95f58ba1c4692ce0f6f",
+        "reviewer": "site-review-ryyiLgLvSSeUXzGJDKKdJVxny6qHXKXi6wi2J3cf58w",
+        "source_sha256": "a7d3b1b9ee429069ec0f8f49cbcb06d9f50b8ea6e74bacea8981bbf56bffa587",
+        "target_digest": "a6fe7d42320efc31ffea31fd63f650e35021272a4914e790394c87631915cba5"
+      },
+      "source": {
+        "authors": [
+          "Jean Cardinal",
+          "Michael Hoffmann",
+          "Vincent Kusters",
+          "Manfred Scheucher",
+          "Hendrik Schrezenmaier",
+          "Raphael Steiner"
+        ],
+        "locator": "Problem 45, Partial results, universal sets through order eleven",
+        "path": "README.md",
+        "prior_credit": "Cardinal, Hoffmann and Kusters give matching sets through order ten. Scheucher, Schrezenmaier and Steiner rule out eleven points at order eleven and exhibit twelve integer points.",
+        "revision": "289f58f69bac557d464bc95f58ba1c4692ce0f6f",
+        "sha256": "a7d3b1b9ee429069ec0f8f49cbcb06d9f50b8ea6e74bacea8981bbf56bffa587"
+      },
+      "state": "ready",
+      "target_digest": "a6fe7d42320efc31ffea31fd63f650e35021272a4914e790394c87631915cba5"
     }
   }
 }

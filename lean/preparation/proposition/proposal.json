@@ -1,0 +1,98 @@
+{
+  "clauses": [
+    {
+      "excerpt": "1 \\le n \\le 10",
+      "id": "range",
+      "lean_fragment": "1 ≤ n → n ≤ 10",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "size~$n$",
+      "id": "size",
+      "lean_fragment": "P.card = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "minimum size for $n = 11$ is~$12$",
+      "id": "attainment",
+      "lean_fragment": "P.card = 12 ∧ universal45 11 P",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "no universal set of size~$11$ exists",
+      "id": "lower",
+      "lean_fragment": "universal45 11 Q → 12 ≤ Q.card",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-289f58f69bac557d464bc95f58ba1c4692ce0f6f",
+  "reading": {
+    "en": {
+      "contribution": "This gives the first order where spare points are necessary.",
+      "credit": "Cardinal, Hoffmann and Kusters give matching sets through order ten. Scheucher, Schrezenmaier and Steiner rule out eleven points at order eleven and exhibit twelve integer points.",
+      "motivation": "Combining the two consecutive ranges identifies the first failure without any monotonicity hypothesis.",
+      "statement": "For $1\\le n\\le10$ there is a universal set of size $n$ for order $n$. For order $11$ there is a universal set of size $12$, and every universal set for that order has at least $12$ points.",
+      "title": "Universal point sets for planar graphs through order eleven"
+    },
+    "zh": {
+      "contribution": "这是首次需要备用点的规模。",
+      "credit": "Cardinal、Hoffmann 和 Kusters 给出一至十阶与顶点数等大的点集。Scheucher、Schrezenmaier 和 Steiner 对十一阶排除了十一点，并列出了十二个整数点。",
+      "motivation": "把相邻的两段结果合起来，可直接找出首次失败的阶数，无须假设性质单调。",
+      "statement": "对 $1\\le n\\le10$，有大小为 $n$ 的点集对 $n$ 阶通用。对 $11$ 阶，有大小为 $12$ 的通用点集，且每个通用点集都至少有 $12$ 个点。",
+      "title": "一至十一阶平面图的通用点集"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-162240-84EF-UniversalPointSetsForPlanarGraphsThroughEleven",
+  "review_scope": {
+    "boundary_cases": "At order one a single point suffices. Both ten and eleven are included. An injective assignment already excludes sets of fewer than eleven points. The obstruction rules out eleven. Exactly one site may go unused on the twelve-point witness.",
+    "correspondence": {
+      "conclusion": "For $1\\le n\\le10$ there is a universal set of size $n$ for order $n$. For order $11$ there is a universal set of size $12$, and every universal set for that order has at least $12$ points.",
+      "correspondence": "The first conjunct has both endpoints included and permits a different set for each order. The last two conjuncts state attainment at twelve and the lower bound for order eleven. Together these are the two inputs for the Kobourov deduction.",
+      "definitions": "Use labels in Fin n. Adjacent pairs are unordered. Closed segments for distinct edges may meet only at images of common labels. The additional vertex test also covers isolated vertices. By Fáry’s theorem planarity of simple graphs is equivalent to admitting such a drawing with unrestricted coordinates. ",
+      "hypotheses": "A universal set for order $n$ is a finite set in the real plane on which every simple planar graph on $n$ vertices admits an injective straight-line drawing. Edges meet only at common endpoints. No other vertex lies on an edge. The subset and labeling may depend on the graph.",
+      "reviewer": "site-review-ryyiLgLvSSeUXzGJDKKdJVxny6qHXKXi6wi2J3cf58w",
+      "scope": "Theorem 3 of Cardinal, Hoffmann and Kusters supplies a separate witness for each order from one to ten. Corollary 3 of Scheucher, Schrezenmaier and Steiner gives the exact value at eleven. The lower bound uses the paper’s computer-assisted obstruction. The explicit upper witness was checked separately by enumerating noncrossing triangulations on eleven-point subsets of the listed coordinates. The check concerns the upper bound only.",
+      "source_statement": "For $1\\le n\\le10$ there is a universal set of size $n$ for order $n$. For order $11$ there is a universal set of size $12$, and every universal set for that order has at least $12$ points."
+    },
+    "dependencies": "Finite graphs, finite sets, cardinalities and closed segments in the real plane. ",
+    "domains": "Natural orders, finite simple graphs with labeled vertices and finite sets in the real Euclidean plane. ",
+    "nonvacuity": "An edgeless graph is planar at every order. A triangle needs three noncollinear points. For a fixed order, take one drawing per labeled planar graph. The finite union of their vertex sets is universal.",
+    "preparer": "site-publication-289f58f69bac557d464bc95f58ba1c4692ce0f6f",
+    "reviewer": "site-review-ryyiLgLvSSeUXzGJDKKdJVxny6qHXKXi6wi2J3cf58w",
+    "source_sha256": "a7d3b1b9ee429069ec0f8f49cbcb06d9f50b8ea6e74bacea8981bbf56bffa587",
+    "target_digest": "a6fe7d42320efc31ffea31fd63f650e35021272a4914e790394c87631915cba5"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jean Cardinal",
+      "Michael Hoffmann",
+      "Vincent Kusters",
+      "Manfred Scheucher",
+      "Hendrik Schrezenmaier",
+      "Raphael Steiner"
+    ],
+    "locator": "Problem 45, Partial results, universal sets through order eleven",
+    "path": "README.md",
+    "prior_credit": "Cardinal, Hoffmann and Kusters give matching sets through order ten. Scheucher, Schrezenmaier and Steiner rule out eleven points at order eleven and exhibit twelve integer points.",
+    "revision": "289f58f69bac557d464bc95f58ba1c4692ce0f6f",
+    "sha256": "a7d3b1b9ee429069ec0f8f49cbcb06d9f50b8ea6e74bacea8981bbf56bffa587"
+  },
+  "source_digest": "a7d3b1b9ee429069ec0f8f49cbcb06d9f50b8ea6e74bacea8981bbf56bffa587",
+  "sources": {
+    "README.md": {
+      "sha256": "a7d3b1b9ee429069ec0f8f49cbcb06d9f50b8ea6e74bacea8981bbf56bffa587"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.Analysis.Convex.Segment\nimport Mathlib.Combinatorics.SimpleGraph.Basic\n\nabbrev Pt45 := EuclideanSpace ℝ (Fin 2)\n\ndef Drawing45 {n : ℕ} (G : SimpleGraph (Fin n)) (p : Fin n → Pt45) : Prop :=\n  Function.Injective p ∧\n    ∀ u v x y, G.Adj u v → G.Adj x y → s(u,v) ≠ s(x,y) →\n      segment ℝ (p u) (p v) ∩ segment ℝ (p x) (p y) ⊆\n        p '' (({u,v} : Set (Fin n)) ∩ {x,y})\n\ndef Strict45 {n : ℕ} (G : SimpleGraph (Fin n)) (p : Fin n → Pt45) : Prop :=\n  Drawing45 G p ∧ ∀ u v, G.Adj u v → ∀ w, p w ∈ segment ℝ (p u) (p v) → w = u ∨ w = v\n\ndef planar45 {n : ℕ} (G : SimpleGraph (Fin n)) : Prop :=\n  ∃ p, Strict45 G p\n\ndef universal45 (n : ℕ) (P : Finset Pt45) : Prop :=\n  ∀ G : SimpleGraph (Fin n), planar45 G →\n    ∃ p, Strict45 G p ∧ ∀ i, p i ∈ P\n\ndef wishpool_target_prop : Prop :=\n  (∀ n : ℕ, 1 ≤ n → n ≤ 10 → ∃ P : Finset Pt45, P.card = n ∧ universal45 n P) ∧\n  (∃ P : Finset Pt45, P.card = 12 ∧ universal45 11 P) ∧\n    ∀ Q : Finset Pt45, universal45 11 Q → 12 ≤ Q.card",
+    "state": "preparing",
+    "target_digest": "a6fe7d42320efc31ffea31fd63f650e35021272a4914e790394c87631915cba5"
+  },
+  "target_id": "proposition"
+}
